@@ -4,6 +4,8 @@
 
 # ⚡ LANITS — 局域网信息中转站
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 > **L**ocal **A**rea **N**etwork **I**nformation **T**ransfer **S**tation
 
 在电脑上复制 → 手机自动收到 📋 在手机上复制 → 电脑自动获取 🔥 发送图片、视频、ZIP、DOCX，局域网满速不压缩。优化了必须同品牌类型的手机和电脑才能互传文件的缺点
